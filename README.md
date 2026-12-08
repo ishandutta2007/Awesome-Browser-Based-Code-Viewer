@@ -76,3 +76,59 @@ Below is a detailed comparison of commercial hosted browser-based code viewers, 
 | **[Sourcegraph](https://sourcegraph.com)** | **$2.6B Valuation** ($225M+ raised, Series D unicorn) | 🔍 Enterprise code intelligence platform providing lightning-fast regex/structural code search across millions of repositories, `SCIP` symbol navigation, and **Cody** AI. | Distributed Zoekt trigram indexers + SCIP precise code intelligence | **~$49/user/month** (Enterprise Search; self-hosted & cloud) | **Free public code search** at `sourcegraph.com` + free open-source search engine (`Zoekt`) |
 | **[Replit](https://replit.com)** | **$1.16B+ Valuation** ($220M+ raised, Series B+ unicorn) | 🟠 Browser-based collaborative IDE and AI software creation platform (**Replit Agent**) supporting 50+ languages, instant cloud deployments, and multiplayer editing. | Cloud Nix containers with Nix package manager, PostgreSQL, and live hosting | **$0/month** (Starter); **$25/month** ($20/mo billed annually for Replit Core with AI credits) | **Permanent Free Tier** (Public workspaces, basic compute, and limited Replit Agent trial) |
 | **[StackBlitz](https://stackblitz.com)** | **~$700M+ Valuation** ($105M+ raised; creators of **Bolt.new**) | ⚡ Instant full-stack Web IDE powered by **WebContainers**—running Node.js, Vite, Next.js, and npm completely inside the browser via WebAssembly in milliseconds. | In-browser WebAssembly OS (**WebContainers**) with zero server latency | **$0/month** (Personal free tier); **$20/month** (Pro with private projects & higher limits) | **Permanent Free Tier** (Unlimited public projects & instant GitHub repo imports) |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+Below are the leading open-source browser-based code viewers, self-hosted web IDEs, web code editors, code search engines, and AI repository documentation tools, **sorted by GitHub stars (descending)**:
+
+| Rank | Repository | Category | Description |
+|:---:|:---|:---|:---|
+| 1 | **[coder/code-server](https://github.com/coder/code-server)** [![GitHub stars](https://img.shields.io/github/stars/coder/code-server?style=social&color=white)](https://github.com/coder/code-server/stargazers) | Self-Hosted Web IDE | Run VS Code on any remote machine and access it through a browser. |
+| 2 | **[go-gitea/gitea](https://github.com/go-gitea/gitea)** [![GitHub stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers) | Self-Hosted Git & Code Viewer | Painless self-hosted all-in-one software development service with Git hosting, code review, and web repository browsing. |
+| 3 | **[microsoft/monaco-editor](https://github.com/microsoft/monaco-editor)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/monaco-editor?style=social&color=white)](https://github.com/microsoft/monaco-editor/stargazers) | Web Code Editor | The browser-based code editor that powers VS Code, featuring IntelliSense, diffing, and syntax highlighting. |
+| 4 | **[yamadashy/repomix](https://github.com/yamadashy/repomix)** [![GitHub stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social&color=white)](https://github.com/yamadashy/repomix/stargazers) | AI Repo Explorer | Packs an entire repository into a single, AI-friendly file for feeding codebases to Large Language Models. |
+| 5 | **[ajaxorg/ace](https://github.com/ajaxorg/ace)** [![GitHub stars](https://img.shields.io/github/stars/ajaxorg/ace?style=social&color=white)](https://github.com/ajaxorg/ace/stargazers) | Web Code Editor | High-performance embeddable code editor written in JavaScript (Ajax.org Cloud9 Editor). |
+| 6 | **[conwnet/github1s](https://github.com/conwnet/github1s)** [![GitHub stars](https://img.shields.io/github/stars/conwnet/github1s?style=social&color=white)](https://github.com/conwnet/github1s/stargazers) | Instant `1s` Viewer | One second to read GitHub code with VS Code in the browser by changing `github.com` to `github1s.com`. |
+| 7 | **[eclipse-theia/theia](https://github.com/eclipse-theia/theia)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-theia/theia?style=social&color=white)](https://github.com/eclipse-theia/theia/stargazers) | Cloud & Desktop IDE Platform | Open-source platform for building custom cloud and desktop IDEs and tools, including Theia AI. |
+| 8 | **[AsyncFuncAI/deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open)** [![GitHub stars](https://img.shields.io/github/stars/AsyncFuncAI/deepwiki-open?style=social&color=white)](https://github.com/AsyncFuncAI/deepwiki-open/stargazers) | AI Repo Wiki | Open-source AI-powered wiki generator for GitHub, GitLab, and Bitbucket repositories. |
+| 9 | **[stackblitz/bolt.new](https://github.com/stackblitz/bolt.new)** [![GitHub stars](https://img.shields.io/github/stars/stackblitz/bolt.new?style=social&color=white)](https://github.com/stackblitz/bolt.new/stargazers) | AI Web IDE (WebContainers) | Prompt, run, edit, and deploy full-stack web applications directly in the browser via WebContainers. |
+| 10 | **[coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest)** [![GitHub stars](https://img.shields.io/github/stars/coderamp-labs/gitingest?style=social&color=white)](https://github.com/coderamp-labs/gitingest/stargazers) | AI Repo Explorer | Replace `hub` with `ingest` in any GitHub URL to get a prompt-friendly extract of a codebase. |
+| 11 | **[gitpod-io/gitpod](https://github.com/gitpod-io/gitpod)** [![GitHub stars](https://img.shields.io/github/stars/gitpod-io/gitpod?style=social&color=white)](https://github.com/gitpod-io/gitpod/stargazers) | Cloud Dev Environments | Developer platform for on-demand, automated cloud development environments. |
+| 12 | **[codesandbox/codesandbox-client](https://github.com/codesandbox/codesandbox-client)** [![GitHub stars](https://img.shields.io/github/stars/codesandbox/codesandbox-client?style=social&color=white)](https://github.com/codesandbox/codesandbox-client/stargazers) | Browser Sandbox IDE | Online IDE and client-side bundler for rapid web development in the browser. |
+| 13 | **[codemirror/dev](https://github.com/codemirror/dev)** [![GitHub stars](https://img.shields.io/github/stars/codemirror/dev?style=social&color=white)](https://github.com/codemirror/dev/stargazers) | Web Code Editor | Extensible, modular in-browser code editor (CodeMirror 6) built for mobile and desktop web apps. |
+| 14 | **[gitpod-io/openvscode-server](https://github.com/gitpod-io/openvscode-server)** [![GitHub stars](https://img.shields.io/github/stars/gitpod-io/openvscode-server?style=social&color=white)](https://github.com/gitpod-io/openvscode-server/stargazers) | Self-Hosted Web IDE | Run upstream VS Code on a remote machine with access through a modern web browser from anywhere. |
+| 15 | **[oracle/opengrok](https://github.com/oracle/opengrok)** [![GitHub stars](https://img.shields.io/github/stars/oracle/opengrok?style=social&color=white)](https://github.com/oracle/opengrok/stargazers) | Code Search & Cross-Ref | Fast and usable source code search and cross-reference engine written in Java. |
+| 16 | **[livegrep/livegrep](https://github.com/livegrep/livegrep)** [![GitHub stars](https://img.shields.io/github/stars/livegrep/livegrep?style=social&color=white)](https://github.com/livegrep/livegrep/stargazers) | Code Search | Interactive regex source code search engine powering `livegrep.com`. |
+| 17 | **[sourcegraph/zoekt](https://github.com/sourcegraph/zoekt)** [![GitHub stars](https://img.shields.io/github/stars/sourcegraph/zoekt?style=social&color=white)](https://github.com/sourcegraph/zoekt/stargazers) | Code Search | Fast trigram-based code search engine used by Sourcegraph. |
+| 18 | **[surrealdb/surrealist](https://github.com/surrealdb/surrealist)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealist?style=social&color=white)](https://github.com/surrealdb/surrealist/stargazers) | Browser Query & Schema Viewer | Visual browser-based workbench and code/query editor for SurrealDB. |
+| 19 | **[judge0/ide](https://github.com/judge0/ide)** [![GitHub stars](https://img.shields.io/github/stars/judge0/ide?style=social&color=white)](https://github.com/judge0/ide/stargazers) | Online Code Editor & Runner | Simple, free, and open-source online code editor and execution environment powered by Judge0. |
+| 20 | **[sveltejs/svelte-repl](https://github.com/sveltejs/svelte-repl)** [![GitHub stars](https://img.shields.io/github/stars/sveltejs/svelte-repl?style=social&color=white)](https://github.com/sveltejs/svelte-repl/stargazers) | In-Browser REPL | The interactive in-browser `<Repl>` code editor and compiler component used on the Svelte website. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Browser-Based-Code-Viewer&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Browser-Based-Code-Viewer&Date)
+
+---
+
+## 💖 Support
+
+If you find this directory useful, please consider giving it a ⭐ on GitHub or sharing it with your team!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Feel free to open a pull request to add new browser-based code viewers, Web IDEs, or open-source tools, or open an issue to suggest updates.
+
+---
+
+## ⚖️ Disclaimer
+
+This repository is a curated community resource. All trademarks, logos, and product names belong to their respective owners.
