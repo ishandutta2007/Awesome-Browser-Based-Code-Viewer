@@ -1,6 +1,10 @@
-# Awesome-Browser-Based-Code-Viewer
+# 🚀 Awesome Browser-Based Code Viewer
 
-## Top Browser-Based Code Viewer & Web IDE Ecosystem
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Browser-Based Code Viewer - Zero-Install Web IDEs, Instant GitHub1s Readers, Wasm Sandboxes, and AI Codebase Explorers" width="100%" />
+</p>
+
+## 🌐 Top Browser-Based Code Viewer & Web IDE Ecosystem
 
 <div align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
@@ -10,9 +14,7 @@
 
 ---
 
-# 🚀 Awesome Browser-Based Code Viewer
-
-> 🌟 A curated directory of leading zero-install browser code viewers, WebAssembly in-browser runtimes, cloud development environments, AI repository documentation explorers, and open-source web editors for **Instant Repository Reading (`1s` / `.dev`)**, **Cross-Repo Code Search**, and **Self-Hosted Browser IDEs**.
+> 🌟 **The definitive curated directory of browser-based code viewers, zero-install Web IDEs, WebAssembly (Wasm) in-browser runtimes, cloud development environments (CDEs), semantic code search engines, and AI repository documentation explorers.** Whether you need **instant repository reading (`1s` / `.dev`)**, **cross-repo code search**, **self-hosted VS Code servers**, or **AI codebase wikis**, this guide covers the complete ecosystem.
 
 ---
 
@@ -112,14 +114,20 @@ Below are the leading open-source browser-based code viewers, self-hosted web ID
 ---
 
 ## 📈 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Browser-Based-Code-Viewer&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Browser-Based-Code-Viewer&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Browser-Based-Code-Viewer&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Browser-Based-Code-Viewer&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this directory useful, please consider giving it a ⭐ on GitHub or sharing it with your team!
+🙏 **Thank you for exploring Awesome Browser-Based Code Viewer!** Maintaining and curating this directory takes time and effort. If you found this list helpful:
+
+- ⭐ **Star** this repository to help others discover it!
+- 🍴 **Fork** it to customize or contribute your favorite tools.
+- 📣 **Share** it with your team, friends, and developer communities.
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and open-source work!
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
